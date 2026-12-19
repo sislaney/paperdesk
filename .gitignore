@@ -1,0 +1,9 @@
+.session/
+__pycache__/
+*.pyc
+runtime/
+*.json
+*.docx
+*.pdf
+*.zip
+*.log
